@@ -30,7 +30,25 @@ else :
     else :
         print("ajahai fale aayo lol")
 
+#lu practice garum hai
+username =driver.find_element("id","user-name")
+password =driver.find_element("id","password")
+username.clear()
+
+
+# password.clear() note: ya lekhda clear bhyana
 
 
 
+username.send_keys("standard_user")
+password.clear()
+
+password.send_keys("secret_sauce")
+print("Username value:", username.get_attribute("value"))
+print("Password value:", password.get_attribute("value"))
+
+if username.get_attribute("value")=="standard_user" and password.get_attribute("value")=="secret_sauce":
+    print("sucess task")
+else:
+    print("not sucess")
 driver.quit()
